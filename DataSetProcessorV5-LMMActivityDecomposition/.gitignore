@@ -1,0 +1,39 @@
+# Visual Studio
+.vs/
+**/.vs/
+**/.vs/**
+.vscode/
+
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+bin/Debug/
+bin/Release/
+obj/Debug/
+obj/Release/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compiled files
+*.dll
+*.exe
+*.pdb
+*.log
+
+# IDE
+*.code-workspace
+.vsconfig
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# JetBrains
+.idea/
+
+# Rider
+*.sln.iml
